@@ -14,7 +14,7 @@ Graduation project Business Intelligence platform for communication campaign per
 
 ## SQL Server dependency
 
-- **Server:** `LAPTOP-DFPCB8G1`
+- **Server:** `LAPTOP-FHB43VH`
 - **Database:** `TowerHouseBI_DW`
 - **API login:** `towerhouse_api` / `YourStrongPassword123!`
 
